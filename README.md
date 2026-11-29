@@ -467,14 +467,6 @@ application-example.properties
 
 sem informações sensíveis.
 
----
-
-## 17. Objetivo acadêmico
-
-Esta API faz parte do projeto desenvolvido para as disciplinas de:
-
-- **Construção de Software II**
-- **Interação Humano Computador**
 
 No contexto de Construção de Software II, o backend atende principalmente aos requisitos relacionados à implementação funcional, comunicação entre aplicação e servidor, API REST, persistência das interações, modelo de dados para Analytics, organização do código e documentação técnica.
 
