@@ -8,7 +8,11 @@ O backend foi desenvolvido utilizando **Spring Boot**, com persistência dos dad
 
 ## 1. Sobre o projeto
 
-O Museu Digital é uma aplicação interativa que permite ao visitante explorar conteúdos relacionados à história e à cultura brasileira.
+O Museu Digital é uma aplicação interativa que permite ao visitante explorar conteúdos relacionados à história das tecnologias.
+
+
+O repositório do frontend segue abaixo:
+https://github.com/Ghoscop/museu-digital.git
 
 A API fornece os serviços necessários para que o aplicativo possa:
 
